@@ -25,9 +25,9 @@ export const CATEGORIES: Category[] = [
 
 export interface SurveyResponse {
   id: number;
-  q1: string; // 1-5
+  q1: '1' | '2' | '3' | '4' | '5';
   q2: 'yes' | 'no' | 'partial';
-  q3: string; // 1-5
+  q3: '1' | '2' | '3' | '4' | '5';
   comments?: string;
   timestamp: string;
   date: string;
