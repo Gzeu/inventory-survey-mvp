@@ -57,8 +57,8 @@ export interface DashboardStats {
 }
 
 export interface ExportOptions {
-  fromDate?: Date;
-  toDate?: Date;
+  fromDate?: Date | string;
+  toDate?: Date | string;
   includeInventory: boolean;
   includeSurveys: boolean;
 }
