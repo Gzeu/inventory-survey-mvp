@@ -21,7 +21,7 @@ export const CATEGORIES: readonly Category[] = [
   'Supplies',
   'Clothing',
   'Other'
-];
+] as const;
 
 export interface SurveyResponse {
   id: number;
