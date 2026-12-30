@@ -15,7 +15,7 @@ export interface InventoryItem {
 
 export type Category = 'Electronics' | 'Furniture' | 'Supplies' | 'Clothing' | 'Other';
 
-export const CATEGORIES: Category[] = [
+export const CATEGORIES: readonly Category[] = [
   'Electronics',
   'Furniture',
   'Supplies',
