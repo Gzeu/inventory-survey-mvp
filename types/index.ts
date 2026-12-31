@@ -34,6 +34,7 @@ export interface SurveyResponse {
 }
 
 export interface Activity {
+  id: string | number;
   message: string;
   type: 'info' | 'success' | 'warning' | 'error';
   timestamp: string;
